@@ -64,7 +64,7 @@ spec:
               access: proxy
               jsonData:
                 authenticationType: gce
-                defaultProject: __GCP_PROJECT__
+                defaultProject: project-e216926c-fa97-4f27-87b
         # Without requests Autopilot defaults the sidecar to 500m / 2 GiB.
         sidecar:
           resources:

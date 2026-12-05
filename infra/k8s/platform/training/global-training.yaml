@@ -40,7 +40,7 @@ spec:
             app.kubernetes.io/name: trainer
             app.kubernetes.io/part-of: riffle
         spec:
-          serviceAccountName: trainer # Google account riffle-__ENVIRONMENT__-trainer
+          serviceAccountName: trainer # Google account riffle-prod-trainer
           automountServiceAccountToken: false
           priorityClassName: riffle-batch
           restartPolicy: Never

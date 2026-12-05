@@ -21,7 +21,7 @@ spec:
             trace:
               backend: gcs
               gcs:
-                bucket_name: __GCP_PROJECT__-__ENVIRONMENT__-tempo
+                bucket_name: project-e216926c-fa97-4f27-87b-prod-tempo
               wal:
                 path: /var/tempo/wal
           retention: 336h
@@ -34,7 +34,7 @@ spec:
           create: true
           name: tempo
           annotations:
-            iam.gke.io/gcp-service-account: riffle-__ENVIRONMENT__-tempo@__GCP_PROJECT__.iam.gserviceaccount.com
+            iam.gke.io/gcp-service-account: riffle-prod-tempo@project-e216926c-fa97-4f27-87b.iam.gserviceaccount.com
         persistence:
           enabled: true
           size: 10Gi
