@@ -12,7 +12,7 @@ spec:
   project: default
   source:
     repoURL: https://github.com/ru-dr/riffle.git
-    targetRevision: main
+    targetRevision: dev
     path: infra/k8s/platform/backfill
   destination:
     server: https://kubernetes.default.svc

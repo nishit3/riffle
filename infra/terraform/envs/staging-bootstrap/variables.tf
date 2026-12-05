@@ -25,7 +25,7 @@ variable "git_repo_url" {
 variable "git_revision" {
   description = "Branch, tag or commit Argo CD follows."
   type        = string
-  default     = "main"
+  default     = "dev"
 }
 
 variable "apps_path" {

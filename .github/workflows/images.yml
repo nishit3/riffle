@@ -22,7 +22,7 @@ name: images
 
 on:
   push:
-    branches: [main]
+    branches: [main, dev]
     paths:
       - services/app/**
       - services/trainer/**
@@ -144,7 +144,7 @@ jobs:
             context: services/app
             dockerfile: services/app/Dockerfile
     env:
-      PUSH: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.GCP_WORKLOAD_IDENTITY_PROVIDER != '' }}
+      PUSH: ${{ github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/dev') && vars.GCP_WORKLOAD_IDENTITY_PROVIDER != '' }}
     steps:
       - uses: actions/checkout@v7
 
